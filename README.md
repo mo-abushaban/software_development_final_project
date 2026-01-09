@@ -31,28 +31,44 @@ Backend-only Node.js API that:
 ## Project Structure
 
 src/
-app.js
-server.js
-routes/
-news.routes.js
-admin.routes.js
-controllers/
-news.controller.js
-admin.controller.js
-services/
-scraper.service.js
-sync.service.js
-middleware/
-error.middleware.js
-notfound.middleware.js
-utils/
-response.js
-docs/
-swagger.js
+
+        app.js
+        server.js
+
+    routes/
+
+        news.routes.js
+        admin.routes.js
+
+    controllers/
+
+        news.controller.js
+        admin.controller.js
+
+    services/
+
+        scraper.service.js
+        sync.service.js
+
+    middleware/
+
+        error.middleware.js
+        notfound.middleware.js
+
+    utils/
+
+        response.js
+
+    docs/
+
+        swagger.js
 
 prisma/
-schema.prisma
+
+    schema.prisma
+
 prisma.config.ts
+
 .env
 
 ---
